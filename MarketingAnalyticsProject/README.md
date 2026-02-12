@@ -14,6 +14,8 @@ This project analyzes marketing and customer data to understand conversion perfo
 - Power BI
 - PowerPoint
 
+<img width="1318" height="807" alt="image" src="https://github.com/user-attachments/assets/b29dc83c-3c47-410e-8860-86c439b48039" />
+
 ## Key Insights
 - Conversion rates fluctuated throughout the year, with strong seasonal performance in some months and dips in others.
 - Social media engagement declined in later months, indicating the need for improved content strategy.
